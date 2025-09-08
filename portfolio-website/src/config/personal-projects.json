@@ -246,6 +246,14 @@
     "title": "Work Experience",
     "jobs": [
       {
+        "companyName": "Bizowie Cloud ERP",
+        "companyUrl": "https://bizowie.com/",
+        "role": "Junior Software Engineer",
+        "startDate": "Febuary 2025",
+        "endDate": "Present",
+        "descriptionFileName": "bizowie.txt"
+      },
+      {
         "companyName": "Universal Health Services",
         "companyUrl": "https://uhs.com/",
         "role": "Software Engineering Intern",

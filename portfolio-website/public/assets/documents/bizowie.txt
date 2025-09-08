@@ -1,0 +1,5 @@
+Developed & maintained enterprise resource planning software, working independently within a small team to streamline business inventory and accounting operations
+Upgraded the application's email attachment storage solution, migrating 1.5 terabytes of MySQL data onto AWS S3 for better data security and to reduce infrastructure costs by 60%
+Soley designed & implemented a native integration with an external order service, utilizing a REST API and asynchronous tasks to send & receive order information
+Conducted bi-weekly off-hours production code deployments, ensuring constant application improvement while maintaining 99% uptime
+Facilitated technical interviews with potential candidates, evaluating their problem-solving and behaviorial skills to ensure alignment within the team
