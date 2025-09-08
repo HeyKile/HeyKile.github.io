@@ -56,7 +56,7 @@
     {
       "name": "Pick Perfect",
       "primaryColor": "#4f7942",
-      "subtext": "AI Planting Assitant",
+      "subtext": "AI Planting Assistant",
       "contributors": [
         {
           "name": "Kyle Bello",
@@ -259,7 +259,6 @@
         "role": "Software Engineering Intern",
         "startDate": "June 2024",
         "endDate": "December 2024",
-        "logoFilePath": "work-experience-images/uhs.png",
         "descriptionFileName": "uhs.txt"
       },
       {
@@ -268,7 +267,6 @@
         "role": "Undergraduate Teaching Assistant",
         "startDate": "December 2023",
         "endDate": "August 2024",
-        "logoFilePath": "work-experience-images/uta.png",
         "descriptionFileName": "uta.txt"
       },
       {
@@ -277,7 +275,6 @@
         "role": "Server/Bartender",
         "startDate": "June 2021",
         "endDate": "August 2023",
-        "logoFilePath": "work-experience-images/boardroom.png",
         "descriptionFileName": "boardroom.txt"
       }
     ]
